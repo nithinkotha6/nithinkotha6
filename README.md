@@ -1,84 +1,67 @@
-## Hi, I'm Nithin Kotha
-
 <div align="center">
-  <strong>Azure Data Engineer & Architect</strong><br>
-  Texas, USA
+  <h1>Hi, I’m Nithin Kotha</h1>
+  <p><strong>Azure Data Engineer & Architect</strong> · Texas, USA</p>
+  <p>
+    <a href="https://github.com/nithinkotha6"><img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+    <a href="https://nithinkotha6.github.io/"><img src="https://img.shields.io/badge/portfolio-%23007ACC.svg?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Portfolio"></a>
+    <a href="https://www.linkedin.com/in/insert-linkedin-url"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  </p>
 </div>
 
-I build reliable data systems that turn complex information into something useful, trusted, and ready to scale. My work sits at the intersection of data engineering, cloud architecture, and modern AI-enabled applications.
+---
+
+## Summary
+
+I build reliable data systems that make information accessible, trusted, and ready to scale. My work combines data engineering, Azure architecture, and AI-enabled applications with a focus on operational resilience and long-term platform value.
 
 ---
 
 ## Engineering Mindset
 
-- <strong>Build for Intelligence:</strong> Data has little value sitting unused in storage. I focus on building pipelines that make information accessible, queryable, and actionable for analytics, reporting, and AI-driven experiences.
-- <strong>Engineer for Trust:</strong> If a pipeline fails silently, the data cannot be trusted. I design systems with observability, alerting, and self-healing patterns so teams can rely on the outputs with confidence.
-- <strong>Think in Systems:</strong> A good pipeline solves today’s problem; a strong architecture prepares for tomorrow’s growth. I prefer modular design, reusable patterns, and Infrastructure as Code to keep systems maintainable over time.
+- **Build for Intelligence:** Data has no value sitting in a lake. I build pipelines that make information queryable and actionable for dashboards, analytics, and AI.
+- **Engineer for Trust:** Silent failures break confidence. I design systems with observability, alerting, and self-healing logic so teams can trust the data.
+- **Think in Systems:** A good pipeline solves today’s problem; a great architecture supports tomorrow’s scale through modular design and Infrastructure-as-Code.
 
 ---
 
 ## About Me
 
-<strong>Think in systems, build for scale.</strong>
+**Think in systems, build for scale.**
 
-I’m passionate about building reliable data infrastructure and scalable systems designed for long-term endurance. My current focus is simplifying complex data workflows, building automation, and architecting data and AI platforms for next-generation applications.
-
-Currently learning: AI Agentic Frameworks, RAG architectures, and Azure AI Foundry.
+- Passionate about building reliable data infrastructure and scalable systems for long-term endurance.
+- Currently focused on simplifying complex data workflows, automating operations, and architecting data/AI platforms.
+- Learning: AI Agentic Frameworks, RAG architectures, and Azure AI Foundry.
 
 ---
 
 ## Technical Stack
 
-### Languages
-- Python
-- SQL
-- PySpark
-- KQL
-
-### Data Engineering & Analytics
-- Azure Synapse Analytics
-- Azure Data Factory (ADF)
-- Azure Databricks / Spark
-- Log Analytics Workspaces
-
-### Databases
-- PostgreSQL
-- MySQL
-
-### Cloud & Azure Ecosystem
-- Azure Logic Apps
-- Azure Function Apps
-- Azure Core Infrastructure
-
-### DevOps & IaC
-- Terraform
-- CI/CD for Data Pipelines
-
-### AI & Modern Frameworks
-- Azure AI Foundry
-- OpenAI API
-- LangChain
-- FastAPI
-- RAG Architecture
-- Agentic Frameworks
+| Category | Tools & Technologies |
+|---|---|
+| **Languages** | Python · SQL · PySpark · KQL |
+| **Data Engineering** | Azure Synapse Analytics · Azure Data Factory (ADF) · Azure Databricks / Spark · Log Analytics |
+| **Databases** | PostgreSQL · MySQL |
+| **Azure Ecosystem** | Azure Logic Apps · Azure Function Apps · Azure Core Infrastructure |
+| **DevOps & IaC** | Terraform · CI/CD for Data Pipelines |
+| **AI & Frameworks** | Azure AI Foundry · OpenAI API · LangChain · FastAPI · RAG Architecture · Agentic Frameworks |
 
 ---
 
 ## Certifications
 
-- Microsoft Certified: Azure Data Engineer Associate (DP-203)
+- **Microsoft Certified:** Azure Data Engineer Associate (DP-203)
 
 ---
 
 ## Featured Focus Areas
 
-### 1. Scalable Data Pipelines & Lakehouse Architecture
+### Scalable Data Pipelines & Lakehouse Architecture
 End-to-end ETL/ELT pipelines using ADF, Synapse, and PySpark with automated observability and strong operational reliability.
 
-### 2. AI & Agentic Systems Integration
+### AI & Agentic Systems Integration
 Building RAG applications and agentic workflows connected to enterprise data sources using Azure AI Foundry and LangChain.
 
-### 3. Infrastructure as Code (IaC) for Data
+### Infrastructure as Code (IaC) for Data
 Automating Azure data platform provisioning and management using Terraform to improve consistency and scalability.
 
 ---
@@ -89,3 +72,7 @@ Automating Azure data platform provisioning and management using Terraform to im
 - LinkedIn: [Insert LinkedIn Profile URL]
 - Email: [Insert Email Address]
 - GitHub: https://github.com/nithinkotha6
+
+---
+
+<sub>Profile built for clarity, systems thinking, and long-term technical impact.</sub>
