@@ -6,152 +6,135 @@
 
   <!-- Typing animation header -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=%F0%9F%91%8B+Hey%2C+I'm+Nithin+Kotha;Azure+Data+Engineer+%7C+AI+Systems+%7C+Texas+%F0%9F%87%BA%F0%9F%87%B8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=800&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=95&lines=%F0%9F%91%8B+Hey%2C+I'm+Nithin+Kotha;Azure+Data+Architect+%7C+AI+Systems+Engineer+%7C+Texas%2C+USA" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <!-- Tagline -->
+  <!-- High-Impact Executive Tagline -->
   <samp>
-    I architect scalable data platforms on Azure and engineer next-gen AI & Agentic systems—<br/>
-    turning raw data into trusted intelligence that powers decisions at scale.
+    <b>Architecting Petabyte-Scale Azure Data Platforms & Autonomous Agentic AI Systems</b><br/>
+    Bridging high-throughput data infrastructure with LLM intelligence to drive enterprise ROI, operational trust, and scale.
   </samp>
-
-  <br/><br/>
-
-  <!-- Badge links -->
-  <a href="https://github.com/nithinkotha6"><img src="https://img.shields.io/badge/GitHub-nithinkotha6-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;
-  <a href="https://nithinkotha6.github.io/"><img src="https://img.shields.io/badge/Portfolio-nithinkotha6-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Portfolio"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/nithinkotha6"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:nithinkotha6@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0078D4,100:0D1117&height=2" width="100%"/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 🔷  ABOUT ME                                                               -->
+<!-- 🔷  EXECUTIVE PROFILE / ABOUT ME                                          -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> &nbsp;About Me
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> &nbsp;Executive Profile & Value Proposition
 
 <img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260"/>
 
-🏗️ &nbsp;**Currently Building:** Scalable data platforms & intelligent AI-driven pipelines on Azure  
-🧠 &nbsp;**Architecture Focus:** Lakehouse patterns, medallion architectures, event-driven data flows  
-🤖 &nbsp;**AI Passion:** RAG applications, agentic frameworks & LLM-powered automation  
-🎓 &nbsp;**Certified:** Microsoft Azure Data Engineer Associate — **DP-203**  
+🏛️ &nbsp;**Enterprise Data Architecture:** Designing zero-downtime Medallion Lakehouses on Azure (Synapse, Databricks, PySpark) that optimize compute cost (TCO) and accelerate query speeds.  
+🤖 &nbsp;**Autonomous AI Systems:** Engineering production RAG applications & Multi-Agent orchestration workflows (LangChain, Azure AI Foundry, FastAPI) that automate complex analytical operations.  
+🚀 &nbsp;**Infrastructure & Ops:** Provisioning zero-drift Infrastructure-as-Code (Terraform) and bulletproof CI/CD pipelines with automated governance, telemetry, and KQL observability.  
+🎓 &nbsp;**Industry Credential:** Microsoft Certified Azure Data Engineer Associate (**DP-203**).  
 📍 &nbsp;**Based In:** Texas, USA  
-⚡ &nbsp;**Philosophy:** *Build for intelligence · Engineer for trust · Think in systems*
+⚡ &nbsp;**Engineering Philosophy:** *Build for Intelligence · Engineer for Trust · Scale for Enterprise ROI*
 
 <br clear="right"/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0078D4,100:0D1117&height=2" width="100%"/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 🔷  ENGINEERING MINDSET                                                    -->
+<!-- 🔷  TECHNICAL FOCUS & ARCHITECTURE MATRIX                                 -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
-## 🧭 &nbsp;Engineering Mindset
+## 🎯 &nbsp;Technical Focus & Business Value Matrix
 
-> **Build for Intelligence** — Data sitting idle in a lake creates zero value. I build pipelines that make information queryable, trustworthy, and actionable for analytics, dashboards, and AI.
+<div align="center">
 
-> **Engineer for Trust** — Silent failures destroy confidence. I design systems with observability, alerting, and self-healing logic so teams can depend on the data.
+| Core Domain | Stack & Core Technologies | Business & Operational Impact |
+|:---|:---|:---|
+| 🏛️ **Lakehouse & Big Data Engineering** | Azure Synapse · Azure Data Factory (ADF) · Databricks · PySpark · Delta Lake · Snowflake | High-throughput petabyte data ingestion, 99.99% pipeline SLAs, & low-latency analytics data marts |
+| 🤖 **Agentic AI & RAG Systems** | Azure AI Foundry · OpenAI API · LangChain · Vector DBs · FastAPI · RAG Architecture | Context-aware enterprise AI search, automated operational agents, & rapid decision intelligence |
+| 🚀 **DataOps & Infrastructure Automation** | Terraform · GitHub Actions · Azure DevOps · Docker · CI/CD Pipelines | Zero-drift declarative cloud infrastructure, automated testing, & seamless multi-environment deployments |
+| 🗃️ **Telemetry & Data Governance** | PostgreSQL · MySQL · Log Analytics Workspaces · KQL (Kusto Query Language) | Proactive pipeline incident detection, real-time alert triggers, & self-healing workflow recovery |
 
-> **Think in Systems** — A good pipeline solves today's problem; a great architecture supports tomorrow's scale through modular design and Infrastructure-as-Code.
+</div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+<br/>
 
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 🔷  TECH STACK                                                            -->
-<!-- ═══════════════════════════════════════════════════════════════════════════ -->
-
-## 🛠️ &nbsp;Tech Stack
-
-<table>
-  <tr>
-    <td><b>☁️ Cloud & Data Platforms</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Azure_Synapse-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Log_Analytics-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>💻 Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
-      <img src="https://img.shields.io/badge/KQL-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🗃️ Databases</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>⚙️ Azure Ecosystem</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Logic_Apps-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Function_Apps-0062AD?style=flat-square&logo=azurefunctions&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Azure_Core_Infra-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🚀 DevOps & IaC</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CI/CD-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>🤖 AI & ML</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white"/>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/RAG_Architecture-FF6F00?style=flat-square&logo=databricks&logoColor=white"/>
-    </td>
-  </tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0078D4,100:0D1117&height=2" width="100%"/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 🔷  FEATURED PROJECTS                                                     -->
+<!-- 🔷  ARCHITECTURAL DOCTRINE                                                 -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
-## 📂 &nbsp;Featured Projects
+## 🧭 &nbsp;Architectural Doctrine
 
-| # | Project | Description | Tech |
-|:-:|---------|-------------|------|
-| 🏛️ | **Lakehouse Data Platform** | End-to-end medallion architecture (Bronze → Silver → Gold) with automated data quality checks and observability | `ADF` `Synapse` `PySpark` `SQL` |
-| 🤖 | **Data Engineering Agents** | Agentic AI system that automates pipeline monitoring, anomaly detection, and self-healing workflows | `LangChain` `OpenAI` `FastAPI` `Python` |
-| 🔍 | **Enterprise RAG System** | Retrieval-Augmented Generation app connected to enterprise data for context-aware Q&A at scale | `Azure AI Foundry` `LangChain` `RAG` `PostgreSQL` |
-| 🏗️ | **IaC Data Platform** | Fully automated Azure data infrastructure provisioning using Terraform with CI/CD pipelines | `Terraform` `GitHub Actions` `Azure` `CI/CD` |
-| 📊 | **Real-Time Analytics Pipeline** | Streaming data pipeline with event-driven triggers, Log Analytics integration, and live dashboards | `Function Apps` `Logic Apps` `KQL` `Log Analytics` |
+> **💡 Value-Driven Data Engineering**  
+> Data sitting unorganized in a storage bucket is a cost center. I engineer pipelines that transform raw streams into queryable, governed intelligence that fuels executive analytics and LLM applications.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+> **🛡️ Zero-Trust Observability & Resilience**  
+> Silent data failures erode business confidence. Every platform I design incorporates real-time telemetry, KQL anomaly alerting, and automated self-healing fallbacks so downstream systems remain operational.
+
+> **📐 Modular Enterprise Design**  
+> Solving today's analytics problem without planning for tomorrow's scale leads to tech debt. I architect modular, decoupled systems using Terraform IaC to ensure seamless enterprise scaling.
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0078D4,100:0D1117&height=2" width="100%"/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
-<!-- 🔷  CERTIFICATIONS                                                        -->
+<!-- 🔷  TECH STACK & BADGE ARSENAL                                            -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
-## 🏅 &nbsp;Certifications
+## 🛠️ &nbsp;Tech Stack & Badge Arsenal
+
+### ☁️ Cloud & Big Data Platforms
+<p>
+  <img src="https://img.shields.io/badge/Azure_Synapse-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure_Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
+</p>
+
+### 🤖 AI, Machine Learning & Agentic Frameworks
+<p>
+  <img src="https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG_Architecture-FF6F00?style=for-the-badge&logo=databricks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0078D4,100:0D1117&height=2" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- 🔷  FEATURED ENTERPRISE PROJECTS                                          -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## 📂 &nbsp;Featured Enterprise Projects
+
+| # | Enterprise Solution | Problem Solved & Architectural Capability | Key Stack |
+|:-:|---------------------|---------------------------------------------|-----------|
+| 🏛️ | **Enterprise Medallion Lakehouse Platform** | Multi-tier Bronze → Silver → Gold data lakehouse with automated schema enforcement, data quality validation, and Synapse analytics engines | `ADF` `Synapse` `PySpark` `Delta Lake` |
+| 🤖 | **Autonomous Data Engineering Agents** | Multi-agent AI framework leveraging LangChain and LLMs to monitor pipeline health, diagnose query anomalies, and trigger self-healing automated workflows | `LangChain` `OpenAI` `FastAPI` `Python` |
+| 🔍 | **Enterprise RAG System** | Secure Retrieval-Augmented Generation platform indexing enterprise data repositories for low-latency, context-aware LLM query responses | `Azure AI Foundry` `LangChain` `RAG` `PostgreSQL` |
+| 🏗️ | **Declarative IaC Data Infrastructure** | Production-ready Terraform codebase provisioning Azure Synapse, Databricks, ADLS Gen2, and security RBAC via GitHub Actions CI/CD | `Terraform` `GitHub Actions` `Azure` `Bicep` |
+| 📊 | **Real-Time Streaming Telemetry Engine** | Event-driven data pipeline integrating Function Apps, Logic Apps, and Log Analytics with custom KQL alert dashboards for SLA enforcement | `Function Apps` `Logic Apps` `KQL` `Log Analytics` |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0078D4,100:0D1117&height=2" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- 🔷  INDUSTRY CERTIFICATIONS                                               -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+
+## 🏅 &nbsp;Industry Certifications
 
 <p>
   <img src="https://img.shields.io/badge/Microsoft_Certified-DP--203_Azure_Data_Engineer_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="DP-203"/>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0078D4,100:0D1117&height=2" width="100%"/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- 🔷  GITHUB VISUAL ANALYTICS                                               -->
@@ -176,20 +159,20 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0078D4,100:0D1117&height=2" width="100%"/>
 
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 <!-- 🔷  CONNECT WITH ME                                                       -->
 <!-- ═══════════════════════════════════════════════════════════════════════════ -->
 
-## 🤝 &nbsp;Connect With Me
+## 🤝 &nbsp;Connect & Collaborate
 
 <div align="center">
 
   <a href="https://nithinkotha6.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-nithinkotha6.github.io-0078D4?style=for-the-badge" alt="Portfolio"/></a>&nbsp;
   <a href="https://github.com/nithinkotha6"><img src="https://img.shields.io/badge/🐙_GitHub-nithinkotha6-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;
   <a href="https://www.linkedin.com/in/nithinkotha6"><img src="https://img.shields.io/badge/💼_LinkedIn-Nithin_Kotha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:nithinkotha6@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-nithinkotha6-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:nithinreddykotha6@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-nithinkotha6-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -207,8 +190,6 @@
 
   <samp>
     <b>「 Think in systems, build for scale. 」</b>
-    <br/><br/>
-    <i>If my work resonates, consider giving a ⭐ — it fuels the next build.</i>
   </samp>
 
   <br/><br/>
