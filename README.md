@@ -141,7 +141,6 @@
 
 <div align="center">
 
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=nithinkotha6&theme=tokyonight&hide_border=true&background=0D1117&stroke=38BDF8&ring=38BDF8&fire=FF6F00&currStreakLabel=38BDF8" alt="GitHub Streak"/>
 
   <br/><br/>
 
