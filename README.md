@@ -161,7 +161,7 @@
 
   <a href="https://nithinkotha6.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-nithinkotha6.github.io-0078D4?style=for-the-badge" alt="Portfolio"/></a>&nbsp;
   <a href="https://github.com/nithinkotha6"><img src="https://img.shields.io/badge/🐙_GitHub-nithinkotha6-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;
-  <a href="https://www.linkedin.com/in/nithinkotha6"><img src="https://img.shields.io/badge/💼_LinkedIn-Nithin_Kotha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/nithin-k-2538a12bb"><img src="https://img.shields.io/badge/💼_LinkedIn-Nithin_Kotha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
   <a href="mailto:nithinreddykotha6@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-nithinkotha6-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
